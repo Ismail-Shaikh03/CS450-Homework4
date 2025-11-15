@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "https://Ismail-Shaikh03.github.io/CS450-Homework4/static/css/main.0fe98b54.css",
+    "main.js": "https://Ismail-Shaikh03.github.io/CS450-Homework4/static/js/main.39c652b2.js",
+    "index.html": "https://Ismail-Shaikh03.github.io/CS450-Homework4/index.html",
+    "main.0fe98b54.css.map": "https://Ismail-Shaikh03.github.io/CS450-Homework4/static/css/main.0fe98b54.css.map",
+    "main.39c652b2.js.map": "https://Ismail-Shaikh03.github.io/CS450-Homework4/static/js/main.39c652b2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0fe98b54.css",
+    "static/js/main.39c652b2.js"
+  ]
+}
